@@ -1,0 +1,12 @@
+# Conway 生命游戏 —— 依赖清单
+#
+# 环境：Python 3.13.16 实测通过，pygame 2.6.1 实测通过
+# 说明：本项目除 pygame 外只使用 Python 标准库（random），无需额外安装。
+#
+# 安装命令：
+#   python -m pip install -r requirements.txt
+#
+# 或直接安装：
+#   python -m pip install pygame
+
+pygame>=2.0.0
